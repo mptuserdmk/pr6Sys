@@ -1,19 +1,6 @@
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
-.venv/
-venv/
+# Ignore all files and directories by default
+*
 
-# Secrets and env
-.env*
-
-# Temporary and OS files
-~$*
-*.tmp
-*.log
-.DS_Store
-Thumbs.db
-
-# Heavy Word binaries (use PDF and Markdown reports)
-*.docx
+# Allow only PDF reports and .gitignore
+!*.pdf
+!.gitignore
